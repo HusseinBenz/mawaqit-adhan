@@ -8,10 +8,10 @@
 
 /* ---------- Tokens ---------- */
 :root {
-  --font-display: "Instrument Serif", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
-  --font-ui: "Figtree", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-display: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-ui: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
   /* Arabic set — three families, three jobs (see "Arabic typography" below) */
-  --font-ar-ui: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, "Geeza Pro", sans-serif;
+  --font-ar-ui: "Inter", "IBM Plex Sans Arabic", "Segoe UI", Tahoma, "Geeza Pro", sans-serif;
   --font-ar-text: "Noto Naskh Arabic", "IBM Plex Sans Arabic", "Traditional Arabic", serif;
   --font-naskh: "Amiri", "Noto Naskh Arabic", "Traditional Arabic", serif;
   --font-kufi: var(--font-ar-ui);
@@ -135,7 +135,7 @@ h1, h2, h3, h4 { margin: 0; font-weight: 700; line-height: 1.2; }
 .sk-skip:focus { top: 12px; color: var(--bg); }
 
 /* ---------- Type ---------- */
-.sk-display { font-family: var(--font-display); font-weight: 400; letter-spacing: -0.015em; line-height: 1.04; text-wrap: balance; }
+.sk-display { font-family: var(--font-display); font-weight: 650; letter-spacing: -0.035em; line-height: 1.04; text-wrap: balance; }
 .sk-display em { font-style: italic; color: var(--accent, var(--primary)); }
 .sk-eyebrow { display: inline-block; font-size: 12.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--text-3); }
 .sk-lede { font-size: clamp(16.5px, 1.6vw, 19px); line-height: 1.62; color: var(--text-2); }
